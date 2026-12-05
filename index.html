@@ -311,6 +311,27 @@ h1.done .w{animation:none}
 @media(max-width:1000px){.cgrid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.cgrid4{grid-template-columns:minmax(0,1fr)}}
 </style>
+<section class="band contact" id="contact" data-pg="home contact">
+  <div class="wrap cgrid">
+    <div>
+      <h2 data-i="ct.h2"></h2>
+      <p class="lead" data-i="ct.lead"></p>
+      <div class="cinfo">
+        <div><i aria-hidden="true">✆</i><a id="cphone" dir="ltr" href="https://wa.me/923330777788" target="_blank" rel="noopener" style="text-decoration:none"></a></div>
+        <div><i aria-hidden="true">⌂</i><span id="caddr"></span></div>
+      </div>
+      <figure class="photo" style="margin:22px 0 0;height:240px"><img src="https://images.unsplash.com/photo-1539037116277-4db20889f2d4?w=1000&q=70&auto=format&fit=crop" alt="" loading="lazy" decoding="async" onerror="this.remove()"><figcaption>Madrid · Gran Vía</figcaption></figure>
+    </div>
+    <form class="form" id="form" novalidate>
+      <div class="two"><label><span data-i="ct.name"></span><input id="fname" required autocomplete="name"></label><label><span data-i="ct.phone"></span><input id="fphone" required inputmode="tel" autocomplete="tel" placeholder="03xx xxxxxxx" dir="ltr"></label></div>
+      <div class="two"><label><span data-i="ct.city"></span><input id="fcity" list="cities" autocomplete="address-level2" placeholder="Islamabad, Lahore, Karachi…"><datalist id="cities"></datalist></label><label><span data-i="ct.visa"></span><select id="fvisa"></select></label></div>
+      <label><span data-i="ct.month"></span><input id="fmonth" type="month"></label>
+      <label><span data-i="ct.msg"></span><textarea id="fmsg" rows="3" data-p="ct.msgph"></textarea></label>
+      <button class="btn" type="submit" style="justify-content:center" data-i="ct.send"></button>
+      <div class="out" id="fout" role="status"></div>
+    </form>
+  </div>
+</section>
 <section class="band corp" id="corporate" data-pg="corporate">
   <div class="wrap">
     <div class="cgrid4" id="cgrid" style="margin-top:0"></div>
@@ -604,27 +625,6 @@ h1.done .w{animation:none}
 @media(max-width:860px){.cgrid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.form .two{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band contact" id="contact" data-pg="contact">
-  <div class="wrap cgrid">
-    <div>
-      <h2 data-i="ct.h2"></h2>
-      <p class="lead" data-i="ct.lead"></p>
-      <div class="cinfo">
-        <div><i aria-hidden="true">✆</i><a id="cphone" dir="ltr" href="https://wa.me/923330777788" target="_blank" rel="noopener" style="text-decoration:none"></a></div>
-        <div><i aria-hidden="true">⌂</i><span id="caddr"></span></div>
-      </div>
-      <figure class="photo" style="margin:22px 0 0;height:240px"><img src="https://images.unsplash.com/photo-1539037116277-4db20889f2d4?w=1000&q=70&auto=format&fit=crop" alt="" loading="lazy" decoding="async" onerror="this.remove()"><figcaption>Madrid · Gran Vía</figcaption></figure>
-    </div>
-    <form class="form" id="form" novalidate>
-      <div class="two"><label><span data-i="ct.name"></span><input id="fname" required autocomplete="name"></label><label><span data-i="ct.phone"></span><input id="fphone" required inputmode="tel" autocomplete="tel" placeholder="03xx xxxxxxx" dir="ltr"></label></div>
-      <div class="two"><label><span data-i="ct.city"></span><input id="fcity" list="cities" autocomplete="address-level2" placeholder="Islamabad, Lahore, Karachi…"><datalist id="cities"></datalist></label><label><span data-i="ct.visa"></span><select id="fvisa"></select></label></div>
-      <label><span data-i="ct.month"></span><input id="fmonth" type="month"></label>
-      <label><span data-i="ct.msg"></span><textarea id="fmsg" rows="3" data-p="ct.msgph"></textarea></label>
-      <button class="btn" type="submit" style="justify-content:center" data-i="ct.send"></button>
-      <div class="out" id="fout" role="status"></div>
-    </form>
-  </div>
-</section>
 
 <style>
 .office{background:var(--bg)}
